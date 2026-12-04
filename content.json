@@ -1,0 +1,144 @@
+{
+  "name": "Ella Mae Hecto",
+  "email": "hectoellamae@gmail.com",
+  "phone": "+639213466032",
+  "services": [
+    [
+      "dispatch",
+      "Keep every booking on the schedule",
+      "8–10 moves",
+      "Coordinated daily across an 11-truck fleet.",
+      "I enter each booked move in the scheduling app, assign crews of 2 to 5, and allocate trucks around arrival windows. When delays or scope changes come in, I adjust the plan so the crew knows where to go next."
+    ],
+    [
+      "estimates",
+      "Turn walkthroughs into quotes",
+      "10 minutes",
+      "Average from survey to finished local quote.",
+      "I process 8 to 15 surveys a day from photos, video, and live walkthroughs. Sales gets an itemized inventory with dimensions, disassembly notes, total cubic feet, and estimated weight. When sales is at capacity, I calculate the local quote myself."
+    ],
+    [
+      "support",
+      "Resolve the reason for contact",
+      "42% fewer repeat contacts",
+      "During my customer support role at Flip.",
+      "I handle customer questions by chat and email. For disputes and chargebacks, I prioritize cases, document what happened, and give the next specialist the information needed for resolution."
+    ]
+  ],
+  "work": [
+    [
+      "Moving operations",
+      "Every booked move reached dispatch.",
+      "A multi-location moving company needed sales and dispatch to work from the same customer requirements.",
+      "I converted walkthroughs into inventories, prepared local quotes when sales was busy, and transferred every booked job into scheduling.",
+      "Zero bookings missed in the handoff to dispatch."
+    ],
+    [
+      "Customer support",
+      "Fewer customers needed a second contact.",
+      "Customers of an influencer marketplace reached support by chat and email.",
+      "I cut initial response time from 15 seconds to 3 seconds or less and focused on resolving the issue during the first contact.",
+      "Average repeat contacts fell from 137 to 79, a 42% decrease."
+    ],
+    [
+      "Disputes and chargebacks",
+      "A 1,500-case backlog cleared in 15 days.",
+      "A 12-agent fintech disputes team was working through an accumulated queue.",
+      "I standardized triage categories, prioritized queue distribution, and resolved 65 tickets a day with complete case notes.",
+      "Our team brought the backlog to zero. I maintained 92% QA and 89% CSAT."
+    ]
+  ],
+  "roles": [
+    [
+      "Jul 2023 – Present",
+      "Moving Operations & Dispatch Coordinator",
+      "Dan The Moving Man",
+      [
+        "I turn customer photos, videos, and live virtual walkthroughs into quote-ready moving inventories. I identify and count each item, note details like dimensions and disassembly, and estimate the shipment’s total cubic feet and weight. Sales can price the move directly from my inventory without reviewing the footage or asking the customer to walk through everything again.",
+        "When sales is busy, I calculate local estimates myself, averaging 10 minutes from survey to finished quote. Customers can get a price while they’re still making their booking decision.",
+        "Once a move is booked, I make sure it reaches dispatch. While coordinating 8 to 10 moves a day across an 11-truck fleet, I entered every booked job into the scheduling app. Dispatch had every move on its schedule for crew and truck assignment, with zero bookings missed in the handoff.",
+        "I designed a follow-up process that earned reviews from 72% of contacted customers, routed dissatisfied customers to management, and tracked operations in Google Sheets for weekly reporting to the CEO."
+      ]
+    ],
+    [
+      "Sep 2024 – Mar 2025",
+      "Customer Support Specialist",
+      "Flip",
+      [
+        "Customers got a first reply in 3 seconds or less, down from 15 seconds. The bigger change was what happened after that reply: average repeat contacts fell from 137 to 79, a 42% decrease.",
+        "I handled chat and email support for an influencer marketplace and focused on resolving the reason customers reached out during that first exchange. For customers, that meant fewer follow-ups about the same issue. For the support team, it meant fewer repeat requests competing with new ones."
+      ]
+    ],
+    [
+      "Jan 2023 – Jul 2023",
+      "Media & Content Coordinator",
+      "Abigail Solutions",
+      [
+        "Every piece on the content calendar went live on time. I was responsible for the work on both sides of a deadline: editing the video and getting the finished piece published.",
+        "I handled video editing, social media management, and scheduling. That gave the client one person accountable for taking a piece from edit to publication. Across my time in the role, 100% of scheduled content met its publication date."
+      ]
+    ],
+    [
+      "Jan 2020 – Jul 2022",
+      "Disputes & Chargebacks Operations Specialist",
+      "Ubiquity Global Services",
+      [
+        "Our 12-person team brought a backlog of 1,500 dispute and chargeback cases down to zero in 15 days. My contribution was making each case easier to prioritize and easier for the next specialist to pick up.",
+        "I standardized the categories we used in triage, prioritized cases in the queue, and made sure the case notes were complete before handing work forward. That gave the next specialist a record of what had happened and what still needed action.",
+        "I resolved 65 tickets a day for a US fintech client while maintaining 92% quality assurance and 89% customer satisfaction. Those measures show how I handled both sides of dispute work: moving cases through the queue and maintaining the quality of each resolution."
+      ]
+    ]
+  ],
+  "earlier": [
+    [
+      "Jun – Dec 2019",
+      "Customer Service Representative",
+      "ePerformax"
+    ],
+    [
+      "Apr 2018 – Apr 2019",
+      "Customer Account Specialist",
+      "Transcom"
+    ],
+    [
+      "Jul 2017 – Jan 2018",
+      "Seasonal BPO Sales Representative",
+      "iQor"
+    ],
+    [
+      "Sep 2015 – May 2017",
+      "Service Crew",
+      "Golden Arches Development Corp. (McDonald’s)"
+    ]
+  ],
+  "inventory": [
+    [
+      4,
+      "Suitcase"
+    ],
+    [
+      1,
+      "Small box"
+    ],
+    [
+      4,
+      "Medium box"
+    ],
+    [
+      1,
+      "Breakfast table, disassembled"
+    ],
+    [
+      4,
+      "Dining chair, disassembled"
+    ],
+    [
+      1,
+      "55-inch flat-screen TV"
+    ],
+    [
+      1,
+      "Queen mattress"
+    ]
+  ]
+}
