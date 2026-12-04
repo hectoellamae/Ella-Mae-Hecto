@@ -18,16 +18,90 @@ function Tools() {
   return <p className="tools">Supermove · SmartMoving · OnCue · QuickBooks · Zendesk · Salesforce · Google Sheets</p>;
 }
 function Home() {
-  const proof=[['dispatch','8–10 moves','Coordinated daily across an 11-truck fleet.'],['dispatch','Zero bookings missed','In the handoff to dispatch.'],['support','42% fewer repeat contacts','During my customer support role at Flip.']];
-  return <><section className="hero"><div className="wrap split"><div><h1>From walkthrough to quote.<br/>From booking to dispatch.</h1><p>I turn moving surveys into inventories sales can price and get every booked move onto the dispatch schedule.</p><Actions/></div><aside className="metric"><strong>10 <i>min</i></strong><p>Average survey-to-quote time for local moves I price.</p></aside></div></section>
+  const proof=[['estimates','8–15 surveys a day','Turned into inventories sales can price without replaying the footage.'],['dispatch','Zero bookings missed','In the handoff to dispatch.'],['support','42% fewer repeat contacts','During my customer support role at Flip.']];
+  return <><section className="hero"><div className="wrap split"><div><h1>Your next move is waiting on a quote. I can take it from here.</h1><p>Send me the walkthrough. I’ll build the inventory, price the local move when sales is busy, and get the booking onto the crew schedule. I also handle the customer questions that bring people back to your inbox.</p><Actions/></div><aside className="metric"><strong>10 <i>min</i></strong><p>My average from survey to finished quote when I cover local estimates.</p></aside></div></section>
     <section className="band"><div className="wrap tiles">{proof.map(([id,title,text])=><a key={title} href={url('services',id)}><h2>{title}</h2><p>{text}</p></a>)}</div></section>
-    <section className="wrap section"><h2>What I can take off your plate</h2><div className="rows">{data.services.map(([id,title])=><a key={id} href={url('services',id)}>{title}<span aria-hidden="true">↗</span></a>)}</div><Tools/></section></>;
+    <section className="wrap section"><h2>Where could you use a second pair of hands?</h2><div className="rows">{serviceOffers.map(({id,label})=><a key={id} href={url('services',id)}>{label}<span aria-hidden="true">↗</span></a>)}</div><Tools/></section></>;
 }
-function Inventory(){
-  return <article className="paper"><h3>Moving inventory summary</h3><p>16 items · 128.50 ft³ · Estimated 900 lbs</p><table><thead><tr><th>Qty</th><th>Item</th></tr></thead><tbody>{data.inventory.map(([qty,item])=><tr key={item}><td>{qty}</td><td>{item}</td></tr>)}</tbody></table></article>;
+function Inventory() {
+  const count = data.inventory.reduce((total, [qty]) => total + qty, 0);
+  return <article className="paper survey-sample">
+    <h3>Sample moving inventory</h3>
+    <dl className="sample-totals">
+      {[[count, 'items'], ['128.50', 'cubic feet'], ['900', 'estimated lbs']].map(([value, label]) =>
+        <div key={label}><dt>{label}</dt><dd>{value}</dd></div>
+      )}
+    </dl>
+    <details><summary>View itemized inventory</summary>
+      <table><thead><tr><th scope="col">Qty</th><th scope="col">Item</th></tr></thead>
+        <tbody>{data.inventory.map(([qty, item]) => <tr key={item}><td>{qty}</td><td>{item}</td></tr>)}</tbody>
+      </table>
+    </details>
+  </article>;
 }
-function Services(){
-  return <><Mast title="Services">Dispatch, estimating, and customer support for teams with a busy queue.</Mast><div className="wrap section">{data.services.map(([id,title,,,body])=><section className="entry" id={id} key={id}><h2>{title}</h2><div><p>{body}</p>{id==='estimates' && <Inventory/>}</div></section>)}</div></>;
+
+const serviceOffers = [
+  {
+    id: 'estimates',
+    label: 'Virtual surveys & inventories',
+    title: 'Your customer sent a video. What actually needs moving?',
+    problem: 'A customer sends photos and a walkthrough video. Before sales can quote, someone has to identify the furniture, count the boxes, and work out what needs to come apart.',
+    solution: 'I review photos and video or conduct a live virtual survey. I count each item, record dimensions and disassembly notes, and estimate the shipment’s total cubic feet and weight.',
+    result: 'One itemized inventory your estimator can price without replaying the footage or asking the customer to repeat the walkthrough.',
+  },
+  {
+    id: 'local-quotes',
+    label: 'Local estimates',
+    title: 'Your next customer needs a quote. Your estimator is still on a call.',
+    problem: 'The survey is complete, but your sales reps are on calls. Your customer is comparing movers and still needs a price.',
+    solution: 'I take the completed inventory, apply your local moving rates, and calculate the estimate. At Dan The Moving Man, I averaged 10 minutes from survey to finished local quote.',
+    result: 'A finished estimate your customer can act on while they’re deciding, and a sales rep who can finish the call they’re already on.',
+  },
+  {
+    id: 'dispatch',
+    label: 'Dispatch & scheduling',
+    title: 'Sales booked the move. Who’s sending the crew?',
+    problem: 'Sales has confirmed the move. Dispatch still needs a truck, a crew, and an arrival window. If an earlier job runs late, the next assignment needs attention too.',
+    solution: 'I enter the booking in your scheduling app, assign the crew and truck, and adjust assignments when delays, added items, or reschedules affect the day.',
+    result: 'Dispatch can see who is covering each booked move. When plans change, the crew has an updated assignment to work from.',
+  },
+  {
+    id: 'support',
+    label: 'Customer support & disputes',
+    title: '“I already explained this.” Pick up where the customer left off.',
+    problem: 'A customer follows up because their first message didn’t settle the issue. If the case changes hands, they may have to explain it all again.',
+    solution: 'I handle chat and email inquiries, resolve what I can on first contact, and prioritize disputes and chargebacks for review. For each handoff, I document what happened, what’s been done, and what still needs action.',
+    result: 'Your customer gets an answer or a clear next step. The next specialist can pick up the case from the notes, reducing repeat questions and duplicate work.',
+  },
+  {
+    id: 'follow-up',
+    label: 'Post-move follow-up',
+    title: 'The truck is back. How did the move go?',
+    problem: 'A job is off the schedule, but the customer may still have a concern. Without follow-up, the first time management hears about it could be in a public review.',
+    solution: 'I organize post-move outreach, route concerns to management, and track feedback and review submissions in a weekly report.',
+    result: 'You can see who needs a response and which issues keep coming up. At Dan The Moving Man, the process I designed earned reviews from 72% of contacted customers.',
+  },
+];
+
+function Services() {
+  return <>
+    <Mast title="What’s waiting on your team today?">A walkthrough to price, a crew to assign, or a customer waiting for an answer. Here’s where I can step in.</Mast>
+    <div className="wrap section">
+      {serviceOffers.map(({id, label, title, problem, solution, result}) => (
+        <section key={id} id={id} className="entry">
+          <div><small>{label}</small><h2>{title}</h2></div>
+          <div>
+            <dl>
+              <dt>The problem</dt><dd>{problem}</dd>
+              <dt>How I help</dt><dd>{solution}</dd>
+              <dt>What you get</dt><dd>{result}</dd>
+            </dl>
+            {id === 'estimates' && <Inventory/>}
+          </div>
+        </section>
+      ))}
+    </div>
+  </>;
 }
 function Work(){
   return <><Mast title="Selected work">How changes in scheduling, customer support, and triage affected the people waiting on the next step.</Mast><div className="wrap section">{data.work.map(([label,title,...story])=><article className="entry" key={label}><div><small>{label}</small><h2>{title}</h2></div><dl>{story.map((text,i)=><React.Fragment key={i}><dt>{['Situation','What I did','Result'][i]}</dt><dd>{text}</dd></React.Fragment>)}</dl></article>)}</div></>;
